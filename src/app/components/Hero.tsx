@@ -38,9 +38,9 @@ export function Hero() {
           initial={{ opacity: 0, y: -50 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          className="mb-4 md:mb-6 border-4 md:border-8 border-black bg-black inline-block p-4 md:p-6"
+          className="mb-4 md:mb-6 border-4 md:border-8 border-black bg-black inline-block p-4 md:p-6 max-w-full"
         >
-          <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl text-[#f5f1e8] tracking-tight break-words" style={{ fontFamily: "'Playfair Display', serif", fontWeight: 900 }}>
+          <h1 className="text-3xl sm:text-5xl md:text-7xl lg:text-8xl text-[#f5f1e8] tracking-tight break-words" style={{ fontFamily: "'Playfair Display', serif", fontWeight: 900 }}>
             PUVINTHAR
           </h1>
         </motion.div>
@@ -51,9 +51,9 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="mb-6 md:mb-8 border-2 md:border-4 border-black bg-[#f5f1e8] inline-block p-4 md:p-6"
+          className="mb-6 md:mb-8 border-2 md:border-4 border-black bg-[#f5f1e8] inline-block p-4 md:p-6 max-w-full"
         >
-          <h2 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl tracking-tight break-words" style={{ fontFamily: "'Playfair Display', serif", fontWeight: 900 }}>
+          <h2 className="text-2xl sm:text-4xl md:text-6xl lg:text-7xl tracking-tight break-words" style={{ fontFamily: "'Playfair Display', serif", fontWeight: 900 }}>
             STEPHEN
           </h2>
         </motion.div>
@@ -62,7 +62,7 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="mb-8 border-l-4 border-black pl-4 md:pl-6 text-justify max-w-2xl mx-auto"
+          className="mb-8 border-l-4 border-black pl-4 md:pl-6 text-left md:text-justify max-w-2xl mx-auto"
         >
           <p className="text-lg sm:text-xl md:text-2xl leading-relaxed" style={{ fontFamily: "'Libre Baskerville', serif" }}>
             <span className="float-left text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-[0.8] mr-3 mt-1 md:mt-2 font-bold" style={{ fontFamily: "'Playfair Display', serif" }}>V</span>
@@ -126,11 +126,11 @@ export function Hero() {
           initial={{ opacity: 0, scale: 0 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.5, delay: 1 }}
-          className="absolute top-24 right-24 w-24 h-24 border-4 border-red-700 bg-red-700 flex items-center justify-center text-[#f5f1e8] rotate-12"
+          className="absolute top-16 right-4 sm:top-24 sm:right-24 w-20 h-20 sm:w-24 sm:h-24 border-4 border-red-700 bg-red-700 flex items-center justify-center text-[#f5f1e8] rotate-12 z-20"
         >
           <div className="text-center">
-            <div className="text-xs tracking-widest">CLASS OF</div>
-            <div className="text-3xl" style={{ fontFamily: "'Playfair Display', serif", fontWeight: 900 }}>2026</div>
+            <div className="text-[10px] sm:text-xs tracking-widest">CLASS OF</div>
+            <div className="text-2xl sm:text-3xl" style={{ fontFamily: "'Playfair Display', serif", fontWeight: 900 }}>2026</div>
           </div>
         </motion.div>
       </div>
