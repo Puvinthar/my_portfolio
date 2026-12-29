@@ -1,0 +1,21 @@
+---
+slug: jarvis
+title: Jarvis · Offline voice control
+summary: I built a Windows assistant that opens apps, reports system health and speaks back without sending voice recordings to a server.
+stack:
+  - Python
+  - Vosk
+  - pyttsx3
+  - psutil
+outcomes:
+  - Recognised 92% of commands correctly
+  - Packaged as a 40 MB executable.
+repoUrl: null
+demoUrl: null
+featured: true
+order: 4
+status: published
+sanitized: false
+---
+
+I separated wake-word detection from command recognition. After hearing its name, Jarvis listens for a short command. If it hears nothing, it returns to standby. Speech recognition, command handling and spoken replies each have their own module.

@@ -1,0 +1,51 @@
+{
+  "groups": [
+    {
+      "name": "Backend",
+      "items": [{ "name": "Python" }, { "name": "FastAPI" }, { "name": "Nest.js" }]
+    },
+    {
+      "name": "ORM",
+      "items": [{ "name": "SQLAlchemy" }, { "name": "Prisma" }]
+    },
+    {
+      "name": "Data",
+      "items": [{ "name": "PostgreSQL" }, { "name": "ETL/ELT pipelines" }]
+    },
+    {
+      "name": "Frontend",
+      "items": [{ "name": "Next.js" }, { "name": "Tailwind CSS" }]
+    },
+    {
+      "name": "Cloud / DevOps",
+      "items": [
+        {
+          "name": "Azure",
+          "details": ["Container Apps", "managed PostgreSQL", "Communication Services"]
+        },
+        { "name": "Docker" },
+        { "name": "GitHub Actions" }
+      ]
+    },
+    {
+      "name": "Testing",
+      "items": [{ "name": "Playwright" }, { "name": "Postman" }]
+    },
+    {
+      "name": "AI",
+      "items": [
+        { "name": "Generative AI integration" },
+        { "name": "Tool calling" },
+        { "name": "RAG" },
+        { "name": "FAISS" },
+        { "name": "LangGraph" },
+        { "name": "NL2SQL" },
+        { "name": "AI coding agents", "details": ["Cursor", "Codex", "Claude Code"] }
+      ]
+    },
+    {
+      "name": "Observability",
+      "items": [{ "name": "ELK stack" }]
+    }
+  ]
+}

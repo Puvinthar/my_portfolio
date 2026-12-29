@@ -1,0 +1,19 @@
+---
+slug: epoch-zero
+title: Epoch Zero
+summary: I worked in a team of four to build a prototype to estimate when a satellite would pass closest to another satellite or a piece of debris.
+stack: [Python, PyTorch, SGP4, Flask, Three.js]
+outcomes: []
+repoUrl: null
+demoUrl: null
+featured: true
+order: 6
+status: published
+sanitized: true
+---
+
+We used SGP4 to calculate a baseline orbit and trained a neural network to estimate corrections. We set the correction to zero at the start so both paths begin at the same point.
+
+Two orbits can cross on a map even when the objects pass hours apart. Our scanner compares positions at matching times and ranks pairs by their smallest sampled separation. In the 3D viewer, we can move through a pass and compare the two predicted paths.
+
+The objects could pass closer between samples. The estimates help us decide which pairs to examine in more detail.

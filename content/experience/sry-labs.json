@@ -1,0 +1,25 @@
+{
+  "company": "SRY LABS",
+  "role": "AI Engineer",
+  "start": "Aug 2026",
+  "end": "Present",
+  "location": "Chennai, India",
+  "order": 1,
+  "tags": [
+    "Nest.js",
+    "Next.js",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Azure",
+    "Docker",
+    "GitHub Actions",
+    "Playwright",
+    "Postman"
+  ],
+  "bullets": [
+    "Build web applications with Next.js, Nest.js and PostgreSQL.",
+    "Wrote about 150 automated tests, roughly 30 per module.",
+    "Deploy to Azure Container Apps through GitHub Actions and manage PostgreSQL on Azure.",
+    "Used Azure Communication Services for messaging and built a frontend for end-to-end testing."
+  ]
+}

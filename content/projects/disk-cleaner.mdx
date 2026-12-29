@@ -1,0 +1,15 @@
+---
+slug: disk-cleaner
+title: Duplicate file finder
+summary: I built a Windows utility that lets me review duplicate files before choosing what to remove.
+stack: [Python, CustomTkinter, SHA-256, Send2Trash]
+outcomes: []
+repoUrl: null
+demoUrl: null
+featured: false
+order: 7
+status: published
+sanitized: true
+---
+
+Reading every file in full is expensive. I group files by size first, then use parallel workers to compare the contents of likely matches by hash. The interface separates scanning from cleanup and offers a Recycle Bin option.

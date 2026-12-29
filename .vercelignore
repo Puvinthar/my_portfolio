@@ -1,0 +1,27 @@
+# Local state and private development inputs
+.env*
+.dev.vars*
+.wrangler/
+.agents/
+.cursor/
+.codex/
+.next/
+node_modules/
+*.tsbuildinfo
+*.log
+*.zip
+*.pem
+*.key
+/meowmusic-anime-thriller-music-score-cinematic-and-dramatic-589102.mp3
+Portfolio-Codex/
+PORTFOLIO-CONTENT.md
+docs/
+public/film/
+app/playground/
+app/api/chat/
+worker/*.test.ts
+wrangler.jsonc
+AGENTS.md
+README.md
+skills-lock.json
+.git/

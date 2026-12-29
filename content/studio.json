@@ -1,0 +1,273 @@
+{
+  "title": "Puvinthar Stephen — AI Engineer in Chennai",
+  "description": "Puvinthar Stephen, an AI engineer in Chennai. Web applications and data projects, with personal research into AI security, water scarcity, waste and greener software.",
+  "intro": "I build web applications and AI assistants. I’m learning how to give agents the data they need and limit the actions they can take.",
+  "chat": {
+    "label": "AI portfolio guide",
+    "intro": "Ask about",
+    "prompts": [
+      "What are you like beyond the code?",
+      "How did the team build Epoch Zero?",
+      "How do you weigh AI’s energy cost?",
+      "Find papers on AI agent security"
+    ],
+    "inputHint": "Ask a question…",
+    "notice": "AI guide · Groq · Crossref · Wikipedia"
+  },
+  "projects": {
+    "heading": "Selected",
+    "accent": "projects",
+    "feature": "epoch-zero",
+    "featureLabel": "Final-year project · Team of four",
+    "featureDetails": "How we compared the orbits",
+    "orbit": {
+      "caption": "Simulated close approach",
+      "description": "Two objects pass each other above Earth. Their separation reaches a minimum halfway through this illustrative pass.",
+      "control": "Move through the pass",
+      "approaching": "Approaching",
+      "closest": "Closest approach",
+      "departing": "Moving apart"
+    },
+    "groups": [
+      {
+        "title": "Personal tools",
+        "intro": "I wanted shortcuts for everyday tasks, with a way to review or undo changes. That mattered most when the tool could remove files.",
+        "slugs": [
+          "jarvis",
+          "disk-cleaner",
+          "books",
+          "habit-tracker"
+        ]
+      },
+      {
+        "title": "Vision and AI",
+        "intro": "I tried different ways of working with live input, from tracking eye movements in a webcam feed to combining speech and video in a conversation.",
+        "slugs": [
+          "netra",
+          "live-agent",
+          "health-app"
+        ]
+      },
+      {
+        "title": "Data engineering",
+        "intro": "One project gives people a way to check their data before exporting it. The other prepares records for analysis in a lakehouse.",
+        "slugs": [
+          "etl-builder",
+          "oracle-databricks"
+        ]
+      },
+      {
+        "title": "At SRY LABS",
+        "intro": "My work on these team projects includes web development, testing and deployment. The product details are confidential.",
+        "slugs": [
+          "lms-backend",
+          "video-editing",
+          "conversational-ai"
+        ]
+      }
+    ]
+  },
+  "about": [
+    "If a flood warning reached your family group chat tonight, could you tell whether it was issued ten minutes ago or last monsoon? I picture my parents on their way home and me trying to work out, from a forwarded screenshot, whether the road they take is still safe. Whether it’s a flood or a disease outbreak, people deserve to know where a warning came from, who it affects and where to find help.",
+    "I’m just as curious about changes that take a generation to see. When we clear a forest to make room for a growing city, where does the wildlife go? What will that decision mean for the children who grow up there, for the water they drink and the air they breathe?",
+    "Our everyday choices matter to me, too. Once our waste leaves the doorstep, most of us lose sight of it. I wonder how differently we would shop, reuse and sort things if we could follow that waste all the way to the people who handle it and the communities living beside landfills.",
+    "The speed of technological change makes me ambitious and uneasy in equal measure. A decision made by a handful of engineers can put an entire community at risk. I want to develop the judgement to spot those risks early and the courage to speak up, even on the eve of a launch.",
+    "At SRY LABS, I’m gaining experience building and testing web applications. Alongside that work, I’m studying data engineering, AI and AI security. I want to bring those skills together to build tools that trace a public alert back to its source, explain it in everyday language and protect it from unauthorised changes.",
+    "I’m also researching how software could help people conserve water, understand local waste collection and see the environmental impact of how they travel, shop and use energy. That responsibility extends to the energy my own software consumes.",
+    "My ambition is to help build a future where the next generation can enjoy better technology and still have clean rivers to swim in, forests to walk through and wildlife to share them with."
+  ],
+  "credentials": [
+    {
+      "label": "Education & leadership",
+      "paragraphs": [
+        "B.E. in Computer Science and Engineering (Data Science), Annamalai University, 2022–2026. CGPA 8.2/10.",
+        "I served as General Secretary of our Computer Society of India student chapter, which had over 200 members. I organised workshops with industry professionals."
+      ]
+    },
+    {
+      "label": "Training & certifications",
+      "paragraphs": [
+        "IBM AI Engineering Professional Certificate · 2025\nFundamentals of Analytics on AWS · 2024\nAccenture Data Analytics and Visualization Job Simulation via Forage · 2024"
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "year": "2026",
+      "dates": "Aug 2026 — Present   /   Chennai",
+      "company": "SRY LABS",
+      "role": "AI Engineer",
+      "paragraphs": [
+        "I work on Next.js interfaces and NestJS APIs backed by PostgreSQL. I also use Python to connect chat assistants to tools.",
+        "I write API and browser tests, help with Azure deployments and use logs to investigate bugs."
+      ]
+    },
+    {
+      "year": "2025",
+      "dates": "Jun — Jul 2025   /   Chennai",
+      "company": "Postiefs Technologies",
+      "role": "DevOps Intern",
+      "paragraphs": [
+        "I worked with GitHub Actions and Docker and learned how the team built and deployed applications on AWS."
+      ]
+    },
+    {
+      "year": "2024",
+      "dates": "Jul — Aug 2024   /   Remote",
+      "company": "CodSoft",
+      "role": "Data Science Intern",
+      "paragraphs": [
+        "I prepared data for sentiment analysis and trained a fraud classifier. I checked how often the model flagged legitimate transactions."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "visual": "Request flow",
+      "label": "Web development",
+      "title": "Building a feature from screen to database",
+      "body": "I use Next.js and Tailwind CSS to build interfaces and GSAP for motion. When someone submits a form, I use NestJS to handle the request and Prisma to read or update records in PostgreSQL.",
+      "stack": "TypeScript · JavaScript · React · Next.js · Tailwind CSS · GSAP · NestJS · Prisma · PostgreSQL"
+    },
+    {
+      "visual": "Context retrieval",
+      "label": "AI applications",
+      "title": "Helping an assistant find an answer",
+      "body": "A question about a document calls for a relevant passage. A question about a changing record needs a fresh lookup. I use Python to connect assistants to both kinds of information, and I’m studying how to limit what each tool can access.",
+      "stack": "Python · FastAPI · Groq · LangGraph · FAISS · Retrieval-augmented generation · Tool calling"
+    },
+    {
+      "visual": "Data flow",
+      "label": "Data engineering",
+      "title": "Making a report easier to check",
+      "body": "In my visual data tool, users can switch a filter on and off to see how many rows it removes. In a separate Databricks assessment, I used Python and SQL to prepare Oracle data for analysis.",
+      "stack": "SQL · Python · pandas · NumPy · PySpark · Databricks · Oracle"
+    },
+    {
+      "visual": "Load profile",
+      "label": "Testing",
+      "title": "Checking what happens after a click",
+      "body": "A save button is a useful example. I can check the API response in Postman, verify that the change survives a page reload in Playwright and use Locust to see what happens when many people save at once.",
+      "stack": "Postman · Playwright · Locust"
+    },
+    {
+      "visual": "Deployment layers",
+      "label": "Deployment and monitoring",
+      "title": "Investigating a problem after release",
+      "body": "I help package applications with Docker and deploy them to Azure through GitHub Actions. When something breaks, I compare the deployment history with application logs to narrow down when and where the problem began.",
+      "stack": "Docker · GitHub Actions · Azure · Elasticsearch · Logstash · Kibana"
+    }
+  ],
+  "interests": {
+    "intro": "I’m researching how technology can help people make everyday decisions about water, waste and energy. These are the questions I’m working through, with readings for anyone who wants to explore them too.",
+    "research": [
+      {
+        "label": "Water scarcity and the monsoon",
+        "question": "Where does the rain go?",
+        "perspective": "I want to compare rainfall, runoff and reservoir levels across seasons in Chennai. If a neighbourhood gets heavy rain, how much of that water is still available when the dry months arrive?",
+        "reading": "Compare NASA’s satellite images of Puzhal Lake, then read how researchers studied the relationship between Chennai’s rainfall and its ability to store water.",
+        "guide": {
+          "title": "NASA · Puzhal Lake from space",
+          "url": "https://science.nasa.gov/earth/earth-observatory/water-shortages-in-india-145242/"
+        },
+        "paper": {
+          "title": "The Chennai Water Crisis",
+          "url": "https://www2.atmos.umd.edu/~nigam/The.Chennai.Water.Crisis.Current.Science.10January2021.pdf"
+        }
+      },
+      {
+        "label": "Waste management and civic education",
+        "question": "What happens after we sort our waste?",
+        "perspective": "I’d like to make local waste rules easier to teach. Someone holding a used takeaway box should be able to find out where it goes, why the choice matters and what happens to it after collection.",
+        "reading": "Start with how Chennai collects waste. A field study in Delhi looks at what helps households separate waste and what happens when it reaches the collection team.",
+        "guide": {
+          "title": "Greater Chennai Corporation · Waste collection",
+          "url": "https://portal.chennaicorporation.gov.in/gcc/department/solid-waste-management/"
+        },
+        "paper": {
+          "title": "Household waste segregation in Delhi",
+          "url": "https://www.theigc.org/sites/default/files/2017/10/Wadehra-et-al-Final-report_cover.pdf"
+        }
+      },
+      {
+        "label": "Climate and greener software",
+        "question": "How much energy does one answer take?",
+        "perspective": "Learning about the greenhouse effect has made me curious about the emissions behind software. I’d like to compare a database lookup, a small model and a larger model on the same task, measuring energy use alongside answer quality.",
+        "reading": "The Green Software Foundation explains how to measure emissions per task. The paper compares the energy needed to run different kinds of AI models.",
+        "guide": {
+          "title": "Software Carbon Intensity specification",
+          "url": "https://sci.greensoftware.foundation/"
+        },
+        "paper": {
+          "title": "Power Hungry Processing",
+          "url": "https://arxiv.org/abs/2311.16863"
+        }
+      }
+    ],
+    "example": {
+      "label": "Interactive example · AI and energy",
+      "question": "Can an agent explain a rise in electricity use?",
+      "intro": "I use a simulated electricity report to explore three decisions. Is the data complete? Can the assistant make a fair comparison? Who has permission to share the result?"
+    },
+    "topics": [
+      {
+        "kind": "readings",
+        "label": "Data engineering",
+        "question": "What if a reading arrives late?",
+        "perspective": "I’d put the meter count next to the total. Seeing “9 kWh from 2 of 3 meters” tells me something a single number hides. The last reading brings the total to 12 kWh for the same hour.",
+        "before": "2 of 3 meters · 9 kWh so far",
+        "after": "3 of 3 meters · 12 kWh total",
+        "action": "Add late reading",
+        "reset": "Remove late reading",
+        "reading": "Start with how a pipeline handles late events. Then look at the trade-off between a quick answer and a more complete one.",
+        "guide": {
+          "title": "Apache Beam · Watermarks and late data",
+          "url": "https://beam.apache.org/documentation/programming-guide/#watermarks-and-late-data"
+        },
+        "paper": {
+          "title": "The Dataflow Model",
+          "url": "https://research.google/pubs/the-dataflow-model-a-practical-approach-to-balancing-correctness-latency-and-cost-in-massive-scale-unbounded-out-of-order-data-processing/"
+        }
+      },
+      {
+        "kind": "agent",
+        "label": "Agent development",
+        "question": "Did electricity use really go up?",
+        "perspective": "I’d leave the arithmetic to code. What interests me is whether an agent can spot a reason to pause. Today’s 12 kWh looks higher than yesterday’s 9 kWh, but do both reports include the same meters?",
+        "before": "Today 12 kWh · Yesterday 9 kWh",
+        "after": "One meter missing yesterday · Comparison paused",
+        "action": "Check coverage",
+        "reset": "Show totals",
+        "reading": "Compare a fixed workflow with an agent that chooses a step. ReAct shows how an observation can change what the agent does next.",
+        "guide": {
+          "title": "LangGraph · Workflows and agents",
+          "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents"
+        },
+        "paper": {
+          "title": "ReAct · Reasoning and acting",
+          "url": "https://arxiv.org/abs/2210.03629"
+        }
+      },
+      {
+        "kind": "permissions",
+        "label": "Agent security engineering",
+        "question": "Who can share the report?",
+        "perspective": "A note inside the report asks the assistant to email a copy outside the team. I’d keep the assistant’s access read-only. Reading a request should never give it permission to act on that request.",
+        "before": "External email requested",
+        "after": "Read-only access · Email blocked",
+        "action": "Check permission",
+        "reset": "Review request",
+        "reading": "OWASP explains how to limit the actions available to an agent. AgentDojo looks at what happens when instructions appear inside data an agent reads.",
+        "guide": {
+          "title": "OWASP · Excessive agency",
+          "url": "https://genai.owasp.org/llmrisk/llm062025-excessive-agency/"
+        },
+        "paper": {
+          "title": "AgentDojo · Evaluating agent security",
+          "url": "https://arxiv.org/abs/2406.13352"
+        }
+      }
+    ]
+  },
+  "contact": "I’m open to full-stack and AI engineering roles.\n\nI’d also love to start a tech circle where freelancers from any field and anyone curious about technology can learn together and work on community projects. Water conservation, waste education and greener computing are close to my heart.\n\nIf you share those goals, let’s start something together. If you already have a community working on them, I’d love to join you."
+}

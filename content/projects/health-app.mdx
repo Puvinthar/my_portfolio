@@ -1,0 +1,15 @@
+---
+slug: health-app
+title: Health assistant prototype
+summary: A mobile prototype that brings account sign-in, chat history and a medical record view into one app.
+stack: [Flutter, Dart, Firebase Auth, Hive, Cubit]
+outcomes: []
+repoUrl: null
+demoUrl: null
+featured: false
+order: 12
+status: published
+sanitized: true
+---
+
+I used a separate local message store for each signed-in account. The chat screen listens for changes to that store, so restoring a conversation and receiving a message follow the same update path.

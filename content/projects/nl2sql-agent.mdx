@@ -1,0 +1,26 @@
+---
+slug: nl2sql-agent
+title: NL2SQL Query Engine
+summary: People can ask questions in plain English and query PostgreSQL without writing SQL.
+stack:
+  - Python
+  - FastAPI
+  - LangGraph
+  - PostgreSQL
+  - FAISS
+outcomes: []
+repoUrl: null
+demoUrl: null
+featured: true
+order: 2
+status: published
+sanitized: false
+---
+
+## Problem
+
+Non-technical users need to query a PostgreSQL database in plain English.
+
+## Architecture
+
+FastAPI handles requests and LangGraph coordinates the workflow. FAISS supports retrieval, while PostgreSQL stores the workflow state.
