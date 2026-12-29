@@ -1,0 +1,37 @@
+[
+  {
+    "title": "How I work",
+    "href": "#experience",
+    "text": "I’m an AI Engineer at SRY LABS in Chennai. I work across the interface, API and database, and I help connect assistants to tools. Take a Save button. A success message is reassuring, but I’d reload the page and check whether the change survived. If it didn’t, I’d trace the request and compare what the API returned with what was stored. That’s the kind of detail I enjoy figuring out."
+  },
+  {
+    "title": "What I’m like",
+    "href": "#about",
+    "text": "I’m curious about the part of a problem that’s easy to miss. If a flood warning lands in a family chat, I want to know when it was issued and whether it applies to the road someone is about to take. If a neighbourhood looks clean, I wonder where its waste went and who’s handling it. I care about the people living with the consequences of a decision, even when they’ll never see the software behind it."
+  },
+  {
+    "title": "What I can build",
+    "href": "#skills",
+    "text": "I can build a React or Next.js interface, connect it to a NestJS API and work with PostgreSQL. For AI applications I use Python, retrieval and tool calling. I’ve worked with SQL and Python to prepare data for analysis, and with Playwright and Postman to test applications. I’m still early in my career. My work with Docker, GitHub Actions and Azure includes helping with deployments and tracing problems through logs."
+  },
+  {
+    "title": "What I’m curious about",
+    "href": "#lab",
+    "text": "I’m interested in where data engineering, AI and security meet. Imagine an energy report with a missing meter reading. Can the pipeline show what’s missing? Can the assistant explain why the comparison is unfair? If the report contains a note asking the assistant to email it outside the team, what stops it? I’d give the assistant read-only access. A sentence in a report shouldn’t get to grant permissions."
+  },
+  {
+    "title": "What I’m working towards",
+    "href": "#about",
+    "text": "I want to learn enough from real engineering teams to build tools that people can trust when decisions matter. One idea is a local alert that shows its source, explains what’s changing in everyday language and resists unauthorised edits. I’d also like to measure when a simple lookup can do the same job as an AI model while using less energy. These are directions I’m exploring, not products I’ve shipped."
+  },
+  {
+    "title": "Why the environment matters to me",
+    "href": "#lab",
+    "text": "I wonder how a city can flood and still run short of water, what happens to wildlife as cities expand, and how to make waste sorting easier to understand. I’m interested in everyday choices about travel, shopping and energy, and in the cost of computing itself. I want the next generation to have better technology and clean rivers and forests to enjoy."
+  },
+  {
+    "title": "People I’d like to meet",
+    "href": "#contact",
+    "text": "I’d love to start a tech circle or join one where freelancers, engineers and anyone curious about technology can learn together. If someone knows what happens to a takeaway box after collection, that knowledge could be just as useful to a waste education project as knowing how to build the app. I’m also open to full-stack and AI engineering roles."
+  }
+]

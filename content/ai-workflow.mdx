@@ -1,0 +1,26 @@
+---
+title: How I build with AI
+intro: I give coding agents project-wide rules, then narrow the instructions to the files they’re editing. I use reusable skills for recurring tasks and ask agents to run the project checks.
+terminal:
+  command: $ cat AGENTS.md .cursor/rules/animation.mdc
+  caption: Excerpt from AGENTS.md and .cursor/rules
+  lines:
+    - Plan first for anything touching more than ~3 files or changing architecture.
+    - Never invent facts about me.
+    - Animate transform and opacity only.
+    - Don't weaken guardrails to get something working.
+    - Never push to main.
+without:
+  title: Without rules
+  points:
+    - Improvises styling.
+    - Invents copy.
+    - Skips tests.
+with:
+  title: With rules
+  points:
+    - Plans first.
+    - Follows the design system.
+    - Runs the checks.
+activityCaption: Illustrative pattern. Not real commit data.
+---

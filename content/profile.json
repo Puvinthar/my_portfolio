@@ -1,0 +1,25 @@
+{
+  "name": "Puvinthar Stephen",
+  "title": "AI Engineer & Full-Stack Developer",
+  "location": "Chennai, India",
+  "valueProposition": "I build web applications and AI tools at SRY LABS in Chennai, India, from the user interface to the APIs and cloud infrastructure behind it.",
+  "metaDescription": "Puvinthar Stephen is an AI Engineer based in Chennai, India, building full-stack web applications, AI-powered tools and cloud-based systems.",
+  "email": "puvinthar77@gmail.com",
+  "links": {
+    "github": "https://github.com/Puvinthar",
+    "linkedin": "https://www.linkedin.com/in/puvinthar-stephen/"
+  },
+  "resume": "/resume.pdf",
+  "about": "I started in data science, building data pipelines and working with SQL. Today I’m an AI Engineer at SRY LABS. My work spans frontend and backend development, generative AI integration and tool calling. I use automated testing and observability to understand how applications behave. I’m also exploring operating system internals, from how programs run and manage memory to how system calls connect them to the kernel and the underlying hardware.",
+  "stats": [
+    { "value": "~150", "label": "automated tests written" },
+    { "value": "~50", "label": "commits in a single month" },
+    { "value": "1M+", "label": "data points processed in a sentiment pipeline" }
+  ],
+  "education": "B.E. Computer Science & Engineering (Data Science), Annamalai University, Jun 2022 to May 2026, CGPA 8.2 / 10",
+  "leadership": "General Secretary, Computer Society of India (CSI), Annamalai University. Managed a 200+ member chapter and organised technical workshops with industry professionals.",
+  "contact": {
+    "heading": "Let's talk",
+    "subline": "The quickest way to reach me is by email."
+  }
+}

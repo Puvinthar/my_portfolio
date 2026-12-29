@@ -1,0 +1,7 @@
+{
+  "certifications": [
+    { "name": "Professional AI Engineer", "issuer": "IBM", "year": 2025 },
+    { "name": "Fundamentals of Analytics on AWS", "issuer": "AWS", "year": 2024 },
+    { "name": "Data Analytics & Visualization", "issuer": "Accenture Forage", "year": 2024 }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "company": "Codsoft",
+  "role": "Data Science Intern",
+  "start": "Jul 2024",
+  "end": "Aug 2024",
+  "location": "Remote",
+  "order": 3,
+  "tags": ["Python", "SQL", "Scikit-learn"],
+  "bullets": [
+    "Built automated pipelines processing over 1 million data points for sentiment analysis, reaching 90% model accuracy.",
+    "Built a fraud detection classifier that reduced false positives by 25%.",
+    "Wrote SQL with multi-table joins, window functions and schema design for the analytics workload."
+  ]
+}

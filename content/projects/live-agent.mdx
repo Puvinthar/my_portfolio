@@ -1,0 +1,15 @@
+---
+slug: live-agent
+title: A voice assistant that can see
+summary: I connected a microphone and webcam to a live Gemini session so I could ask questions about the scene in front of me.
+stack: [Python, Gemini Live, asyncio, OpenCV, PyAudio]
+outcomes: []
+repoUrl: null
+demoUrl: null
+featured: false
+order: 11
+status: published
+sanitized: true
+---
+
+Audio and video arrive at different rates. I gave microphone input, camera frames and spoken replies separate asynchronous tasks, with blocking audio operations running in worker threads.
